@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevateView | Virtual Real Estate Tours</title>
+    <style>
+        :root {
+            --primary: #4b4b29;
+            --secondary: #c4c09a;
+            --light: #f6f6f2;
+            --dark: #2b2b17;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 15px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav img {
+            max-height: 60px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: var(--secondary);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--primary);
+            padding: 14px 28px;
+            border-radius: 6px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 25px;
+        }
+
+        .section {
+            padding: 70px 0;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .feature-card {
+            width: 300px;
+            padding: 20px;
+            border-radius: 8px;
+            background: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .portfolio-item {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .portfolio-item iframe {
+            width: 100%;
+            height: 220px;
+            border: none;
+            border-radius: 6px;
+        }
+
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        .portfolio-item {
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.portfolio-item h3 {
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+.tour-btn {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 10px 18px;
+    margin-top: 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tour-btn:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <img src="C:\Users\ayub computers\Pictures\Screenshots\elevation_logo.png" alt="Elevation Logo">
+            <div>
+                <a href="#features">Features</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>ElevateView</h1>
+    <p>Virtual Real Estate Exploration — Immersive, Interactive, and Anywhere</p>
+    <a class="cta-btn" href="#contact">Work With Us</a>
+</section>
+
+<section id="features" class="section">
+    <div class="container">
+        <h2>Why ElevateView?</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>Immersive 360° Tours</h3>
+                <p>Explore properties in full detail—walk through every room like you're there.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Interactive Floor Plans</h3>
+                <p>Understand layouts and dimensions with intuitive, interactive navigation.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Accessible Everywhere</h3>
+                <p>No VR headsets—browse from smartphones, tablets or computers.</p>
+            </div>
+            <div class="feature-card">
+                <h3>QR Powered Listings</h3>
+                <p>Scan from signage or brochures and instantly tour the property.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio" class="section">
+    <div class="container">
+        <h2>Live Virtual Tours</h2>
+        <p style="text-align:center;margin-bottom:40px;">
+            Real examples of immersive real-estate presentations powered by ElevateView.
+        </p>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <iframe src="http://tour1.baserealestate.co/"></iframe>
+                <p>Modern Apartment Showcase</p>
+                 <a class="tour-btn" href="https://tour1.baserealestate.co/" target="_blank">
+                    View Virtual Tour
+                </a>
+            </div>
+            <div class="portfolio-item">
+                <iframe src="https://tour2.baserealestate.co/"></iframe>
+                <p>Premium Urban Residence</p>
+                 <a class="tour-btn" href="https://tour2.baserealestate.co/" target="_blank">
+                    View Virtual Tour
+                </a>
+            </div>
+            <div class="portfolio-item">
+                <iframe src="http://tour3.baserealestate.co/"></iframe>
+                <p>Luxury Living Space</p>
+                 <a class="tour-btn" href="https://tour3.baserealestate.co/" target="_blank">
+                    View Virtual Tour
+                </a>
+            </div>
+            <div class="portfolio-item">
+                <iframe src="http://52.90.218.121/"></iframe>
+                <p>Interactive Property Layout</p>
+                 <a class="tour-btn" href="http://52.90.218.121/" target="_blank">
+                    View Virtual Tour
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    
+    <div class="container">
+        <h2>Let's Build Your Virtual Tour</h2>
+        <p style="text-align:center;">Tell us about your project and we’ll bring your properties to life.</p>
+        <p style="text-align:center;margin-top:20px;">
+            📩 <strong>Email:</strong> elevationcreativetech@gmail.com<br>
+            📞 <strong>Phone:</strong> +251 9 23 95 23 57
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Elevation Tech • ElevateView Virtual Touring System</p>
+</footer>
+
+</body>
+</html>
